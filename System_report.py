@@ -54,13 +54,13 @@ def write_report(metrics, report_file):
             "Memory Usage %",
             "Total Memory GB",
             "Available Memory GB",
-            "Disk usage",
+            "Disk Usage %",
             "Total Disk GB",
-            "free Disk Gb"
+            "Free Disk GB"
         ]
 
         writer = csv.DictWriter(file, fieldnames=fieldnames)
-        writer.writeheader
+        writer.writeheader()
         writer.writerow(metrics)
 
 def main():
@@ -78,11 +78,10 @@ def main():
 
     print(f"Computer Name: {metrics['Computer Name']}")
     print(f"CPU Usage: {metrics['CPU Usage %']}")
-    print(f"Memory Usage: {metrics['Memory Usage %']}")
-    print(f"Disk Usage: {metrics['Disk usage %']}")
+    print(f"Memory Usage: {metrics['Memory Usage %']}%")
+    print(f"Disk Usage: {metrics['Disk Usage %']}%")
     print("-----------------------------------------")
     print(f"System report created successfully: {report_file}")
 
 if __name__ == "__main__":
     main()
-    
