@@ -1,0 +1,9 @@
+2026-07-24 12:14:44,107 | INFO | Secure database automation started.
+2026-07-24 12:14:44,109 | INFO | Connected successfully to the SQLite database.
+2026-07-24 12:14:44,114 | INFO | The logs table was created or verified successfully.
+2026-07-24 12:14:44,119 | INFO | 6 sample security log records were inserted.
+2026-07-24 12:14:44,124 | INFO | 2 ERROR events were flagged.
+2026-07-24 12:14:44,125 | INFO | 4 WARNING or ERROR records were retrieved.
+2026-07-24 12:14:44,126 | INFO | 4 alert records were exported to C:\Users\DevonBrown\OneDrive - Smartcon Solutions\Desktop\python-automation-labs\secure_databae_lab\alerts.csv.
+2026-07-24 12:14:44,128 | INFO | Secure database automation completed successfully.
+2026-07-24 12:14:44,128 | INFO | The SQLite database connection was closed.
