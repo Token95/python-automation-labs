@@ -4,6 +4,7 @@
 # Purpose: Gather CPU, memory, and disk useage staticstics on a Windows/ VM Server
 
 import csv
+import os
 import socket
 from datetime import datetime
 
@@ -23,7 +24,7 @@ def get_system_metrics():
     total_memory_gb = round(memory.total / (1024 ** 3), 2)
     available_memory_gb = round(memory.available / (1024 ** 3), 2)
 
-    disk = psutil.disk_usage("C:\\")
+    disk = psutil.disk_usage(os.path.abspath(os.sep))
     disk_usage = disk.percent
     total_disk_gb = round(disk.total / (1024 ** 3), 2)
     free_disk_gb = round(disk.free / (1024 ** 3), 2)
@@ -77,7 +78,7 @@ def main():
     write_report(metrics, report_file)
 
     print(f"Computer Name: {metrics['Computer Name']}")
-    print(f"CPU Usage: {metrics['CPU Usage %']}")
+    print(f"CPU Usage: {metrics['CPU Usage %']}%")
     print(f"Memory Usage: {metrics['Memory Usage %']}%")
     print(f"Disk Usage: {metrics['Disk Usage %']}%")
     print("-----------------------------------------")
