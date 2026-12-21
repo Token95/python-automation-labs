@@ -1,3 +1,0 @@
-Python automation enviorment setup completed successfully.
-Virtural environment created.
-Packages installed: requests, psutil.

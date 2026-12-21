@@ -4,3 +4,13 @@ __pycache__/
 .idea/
 .vscode/
 
+
+# Script output
+automation_output/
+system_report.csv
+secure_database_lab/alerts.csv
+secure_database_lab/run.log
+secure_database_lab/security.db
+
+# Secrets
+.env
